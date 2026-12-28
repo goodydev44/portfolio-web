@@ -12,7 +12,8 @@ const Hero: React.FC = () => {
         </h4>
         <hr className="h-px bg-blue-400 mb-10" />
         <h3 className="text-4xl lg:text-5xl xl:text-7xl font-medium tracking-wide xl:tracking-normal leading-tight mb-5 lg:mb-15 text-text">
-          Software Developer <br /> building <span className="text-primary">modern</span> <br /> web experiences
+          Software Developer <br /> building{" "}
+          <span className="text-primary">modern</span> <br /> web experiences
         </h3>
         <p className="font-light text-lg tracking-wide text-secondary">
           I build fast, responsive, and scalable web applications using{" "}
@@ -26,6 +27,9 @@ const Hero: React.FC = () => {
         <div className="flex items-center font-bold mt-7 text-slate-400 text-xl">
           <TbMinusVertical className="text-4xl" /> Available for Frelance
           Projects
+        </div>
+        <div className="flex items-center font-bold mt-7 text-slate-400 text-xl">
+          <TbMinusVertical className="text-4xl" /> Available to work
         </div>
       </div>
       <img
