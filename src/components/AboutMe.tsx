@@ -8,7 +8,7 @@ const AboutMe: React.FC = () => {
         <div className="heading-line" />
       </div>
       <p className="text-lg tracking-wide font-light text-secondary">
-        I'm a frontend developer passionate about creating clean and interactive
+        I'm a Full Stack developer passionate about creating clean and interactive
         web experiences. I enjoy transforming ideas and designs into real
         products using modern technologies.
       </p>

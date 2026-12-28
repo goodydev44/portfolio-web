@@ -8,9 +8,37 @@ import { Navigation, Pagination, Autoplay } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/navigation";
 import "swiper/css/pagination";
+import { MdOpenInNew } from "react-icons/md";
 
 const Projects: React.FC = () => {
   const projectsData = [
+    {
+      name: "Ludrack",
+      description:
+        "A multiplayer music guessing game with real-time gameplay, user profiles, and a gamification system. Being part of the Ludrack team pushed me beyond my comfort zone and helped me grow as a developer by building advanced features with modern tools. Honestl Ludrack has been a very nice experience.",
+      image:
+        "https://res.cloudinary.com/hmcr9ho2/image/upload/v1798492754/ludrack-img_a58emx.png",
+      tools: [
+        {
+          name: "React",
+          link: "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/reactjs.svg",
+        },
+        {
+          name: "Typescript",
+          link: "https://cdn.jsdelivr.net/gh/selfhst/icons/svg/typescript.svg",
+        },
+        {
+          name: "Pocketbase",
+          link: "https://cdn.jsdelivr.net/gh/selfhst/icons/svg/pocketbase.svg",
+        },
+        {
+          name: "Golang",
+          link: "https://cdn.jsdelivr.net/gh/selfhst/icons/svg/golang.svg",
+        },
+      ],
+      featured: true,
+      link: "https://ludrack.com",
+    },
     {
       name: "Vellux",
       description:
@@ -32,32 +60,7 @@ const Projects: React.FC = () => {
         },
       ],
       featured: false,
-    },
-    {
-      name: "Ludrack",
-      description:
-        "A multiplayer music guessing game with real-time gameplay, user profiles, and a gamification system. Being part of the Ludrack team pushed me beyond my comfort zone and helped me grow as a developer by building advanced features with modern tools. Honestl Ludrack has been a very nice experience.",
-      image:
-        "https://res.cloudinary.com/hmcr9ho2/image/upload/v1784671215/ludrack-img_a58emx.png",
-      tools: [
-        {
-          name: "React",
-          link: "https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/reactjs.svg",
-        },
-        {
-          name: "Typescript",
-          link: "https://cdn.jsdelivr.net/gh/selfhst/icons/svg/typescript.svg",
-        },
-        {
-          name: "Pocketbase",
-          link: "https://cdn.jsdelivr.net/gh/selfhst/icons/svg/pocketbase.svg",
-        },
-        {
-          name: "Golang",
-          link: "https://cdn.jsdelivr.net/gh/selfhst/icons/svg/golang.svg",
-        },
-      ],
-      featured: true,
+      link: "https://vellux.netlify.app/",
     },
   ];
   return (
@@ -84,11 +87,16 @@ const Projects: React.FC = () => {
           {projectsData.map((project) => (
             <SwiperSlide>
               <div className="project-card">
-                <div className="gradient-box" />
+                <div className="gradient-box pointer-events-none" />
                 <div>
-                  <h5 className="text-base tracking-widest font-bold w-fit uppercase text-[#75D2FA]">
-                    {project.name}
-                  </h5>
+                  <div className="flex items-center gap-3 w-fit">
+                    <h5 className="text-base tracking-widest font-bold w-fit uppercase text-[#75D2FA]">
+                      {project.name}
+                    </h5>
+                    <a href={project.link} target="_blank">
+                      <MdOpenInNew className="text-2xl text-gray-400" />
+                    </a>
+                  </div>
                   <hr className="border border-[#22C55E]/80 w-35 mt-1.5 mb-4" />
                   <p className="text-sm tracking-wide text-slate-400">
                     {project.description}
